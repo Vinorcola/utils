@@ -6,3 +6,4 @@ export type Ulid = string
 export type Uuid = string
 
 export type UTCDateRepresentation = string
+export type UTCDateTimeRepresentation = string
